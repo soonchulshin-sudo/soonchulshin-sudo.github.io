@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.soundix.ebookhelper",
+        "sha256_cert_fingerprints": ["7B:41:BC:A6:B1:F0:09:5B:53:83:D2:35:67:41:BF:29:95:45:4E:60:42:9B:B2:D4:1B:1F:C5:60:82:EE:E1:35"]
+      }
+    }]
